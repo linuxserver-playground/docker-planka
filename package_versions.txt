@@ -369,8 +369,8 @@ libbsd                                     0.12.2-r0         apk
 libbz2                                     1.0.8-r6          apk                               
 libcrypto3                                 3.5.9-r1          apk                               
 libcurl                                    8.23.0-r0         apk                               
-libexpat                                   2.10.0-r0         apk                               
-libffi                                     3.8.1-r0          apk                               
+libexpat                                   2.11.0-r0         apk                               
+libffi                                     3.8.2-r0          apk                               
 libgcc                                     15.2.0-r5         apk                               
 libidn2                                    2.3.8-r0          apk                               
 libintl                                    1.0-r0            apk                               
@@ -420,7 +420,7 @@ machinepack-redis                          2.0.7             npm
 machinepack-urls                           6.0.2-0           npm                               
 make-fetch-happen                          15.0.5            npm                               
 makeerror                                  1.0.12            npm                               
-markdown                                   3.11.3            python          (+1 duplicate)    
+markdown                                   3.11.4            python          (+1 duplicate)    
 math-intrinsics                            1.1.0             npm                               
 media-typer                                0.3.0             npm                               
 merge-defaults                             0.2.2             npm                               
@@ -628,7 +628,7 @@ set-function-length                        1.2.2             npm
 setprototypeof                             1.2.0             npm                               
 setuptools                                 70.3.0            python                            
 setuptools                                 84.2.1            python                            
-shadow                                     4.18.0-r1         apk                               
+shadow                                     4.20.4-r0         apk                               
 sharp                                      0.35.5            npm                               
 shebang-command                            2.0.0             npm                               
 shebang-regex                              3.0.0             npm                               
@@ -751,5 +751,5 @@ yaml                                       2.9.1             npm
 yargs                                      3.4.5             npm                               
 zipp                                       3.23.0            python                            
 zlib                                       1.4-r0            apk                               
-zstd-libs                                  1.5.7-r2          apk                               
+zstd-libs                                  1.6.0-r1          apk                               
 zxcvbn                                     4.4.2             npm                               
